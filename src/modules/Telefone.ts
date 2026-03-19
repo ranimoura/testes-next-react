@@ -16,6 +16,10 @@ export class Telefone {
 
 
 
+    get idTelefone() {
+        return this._idTelefone;
+    }
+
     get ddd() {
         return this._ddd;
     }
@@ -48,5 +52,16 @@ export class Telefone {
 
     set ativo(ativo: boolean) {
         this._ativo = ativo
+    }
+
+
+
+    toString() {
+        return `
+        Id Telefone: ${this._idTelefone}
+        DDD: ${this._ddd}
+        Numero: ${this._numeroTelefone}
+        Tipo: ${this._tipoTelefone}
+        Ativo? ${this._ativo}`;
     }
 }

@@ -21,17 +21,11 @@ export class Paciente extends Usuario {
     }
 
     toString() {
-        return `
-        ID: ${super.id}
-        Nome: ${super.nome}
-        Genero: ${super.genero}
+        return super.toString() + `
         Idade: ${this._idade}
         Peso: ${this._peso}
         Altura: ${this._altura}
 
-        ${this._endereco.toString()}
-        
-        Numero Documento: ${super.numeroDocumento}
-        Tipo: ${super.tipoDocumento}`;
+        ${this._endereco.toString()}`;
     }
 }

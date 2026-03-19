@@ -16,6 +16,12 @@ export class Endereco {
         this._estado = estado;
     }
 
+
+    
+    get idEndereco(){
+        return this._idEndereco;
+    }
+
     get logradouro() {
         return this._logradouro;
     }

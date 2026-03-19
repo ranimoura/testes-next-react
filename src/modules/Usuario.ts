@@ -67,4 +67,18 @@ export abstract class Usuario {
     removerTelefone(numeroTelefone: string) {
         this._telefones = this._telefones.filter(telefone => telefone.numeroTelefone = numeroTelefone);
     }
+
+    toString(){
+        return `
+        Id: ${this._id}
+        Nome: ${this._nome}
+        Genero: ${this._genero}
+        
+        Documento:
+        ${this._documento.toString()}
+
+        Telefones:
+        ${this._telefones.join(' - ')}
+        `;
+    }
 }
